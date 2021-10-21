@@ -54,4 +54,4 @@ function draw() {
 }
 ```
 
-> When developing locally, you can be cursed by "Access to image at 'file:///xxx.png' has been blocked by CORS policy". Maybe [this article](https://medium.com/@dtkatz/3-ways-to-fix-the-cors-error-and-how-access-control-allow-origin-works-d97d55946d9) can help.
+> When developing locally, you might be cursed by "Access to image at 'file:///xxx.png' has been blocked by CORS policy". Maybe [this article](https://medium.com/@dtkatz/3-ways-to-fix-the-cors-error-and-how-access-control-allow-origin-works-d97d55946d9) can help.
