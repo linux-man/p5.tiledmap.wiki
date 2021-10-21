@@ -11,7 +11,7 @@ p5.tiledmap CDN is available at [https://www.jsdelivr.com/package/npm/p5.tiledma
 ├── basic.html
 ├── basic.js
 ├── p5.tiledmap.min.js
-├── data
+└── data
     ├── desert.js
     └── tmw_desert_spacing.png
 ```
