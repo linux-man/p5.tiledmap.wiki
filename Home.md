@@ -1,8 +1,22 @@
-## Add [Tiled](https://www.mapeditor.org/) maps to [p5.js](https://p5js.org/).
+# Add [Tiled](https://www.mapeditor.org/) maps to [p5.js](https://p5js.org/).
 
 p5.tiledmap CDN is available at [https://www.jsdelivr.com/package/npm/p5.tiledmap](https://www.jsdelivr.com/package/npm/p5.tiledmap).
 
-### How to use it:
+## How to use it:
+
+### Structure
+
+```
+.
+├── basic.html
+├── basic.js
+├── p5.tiledmap.min.js
+├── data
+    ├── desert.js
+    └── tmw_desert_spacing.png
+```
+
+### Code
 
 **basic.html**
 ```html
