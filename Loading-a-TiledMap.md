@@ -1,15 +1,10 @@
 # Syntax
 ```
 method loadTiledMap
-
 param  {String}   mapName               Map name.
-
 param  {String}   [imagePath]           Path to the image file(s). Default: "/".
-
 param  {Number}   [transparentOffset]   Maximum difference on RGB channels to apply Tile transparency. Default: 4.
-
 param  {Function} [callback]            Name of a function to call once map loads.
-
 return {p5.TiledMap}
 ```
 
