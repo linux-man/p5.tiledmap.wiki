@@ -40,3 +40,22 @@ Visible property is ignored when drawing individual layers.
 The use of a off-screen graphics buffer is optional. Can be used for extra image editing or if you want to use the layer opacity property (which is ignored when drawing to canvas).
 
 Canvas (or the off-screen graphics buffer) IS NOT CLEARED BEFORE (that's up to you). That means you can draw several layers on a buffer, but the layer opacity will affect all layers drawn before.
+
+## Example
+
+```js
+function preload() {
+ tmap = loadTiledMap("desert", "data");
+}
+
+function setup() {
+  createCanvas(800, 600);
+  pg = createGraphics(800, 600);
+}
+
+function draw() {
+  pg.clear();
+  tmap.drawLayer(0, 0, 0, pg);
+  image(pg, 0, 0);
+}
+```
