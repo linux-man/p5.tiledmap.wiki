@@ -1,4 +1,7 @@
-# Syntax
+# loadTiledMap
+
+## Syntax
+
 ```
 method loadTiledMap
 param  {String}   mapName               Map name.
@@ -8,7 +11,8 @@ param  {Function} [callback]            Name of a function to call once map load
 return {p5.TiledMap}
 ```
 
-# Information
+## Information
+
 loadTiledMap() returns a new p5.TiledMap.
 
 TiledMap uses Tiled JavaScript export, which must be loaded previously:
