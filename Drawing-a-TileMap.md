@@ -20,6 +20,14 @@ The use of a off-screen graphics buffer is optional.
 
 Canvas (or the off-screen graphics buffer) IS NOT CLEARED BEFORE DRAWING.
 
+## Example
+
+```js
+function draw() {
+  tmap.draw(x, y);
+}
+```
+
 # drawLayer
 
 ## Syntax
