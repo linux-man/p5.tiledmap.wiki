@@ -109,14 +109,18 @@ function keyPressed(){
 
 # getPositionMode
 
-# getDrawMode
-
 ## Syntax
 
 ```
 method getPositionMode
 return {String}   mode                 "CANVAS" or "MAP". Default: "CANVAS".
+```
 
+# getDrawMode
+
+## Syntax
+
+```
 method getDrawMode
 return {Constant} mode                 CORNER or CENTER. Default: CORNER.
 ```
