@@ -124,3 +124,20 @@ return {String}   mode                 "CANVAS" or "MAP". Default: "CANVAS".
 method getDrawMode
 return {Constant} mode                 CORNER or CENTER. Default: CORNER.
 ```
+
+# getPosition
+
+## Syntax
+
+```
+method getPosition
+return {p5.Vector}
+```
+
+## Information
+
+Depending on dramMode, returns the camera corner or center coordinates.
+
+Depending on positionMode, returns the Map or Canvas coordinates.
+
+Essentially, you get the coordinates of last draw.
