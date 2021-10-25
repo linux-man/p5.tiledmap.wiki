@@ -5,7 +5,7 @@
 method draw
 param  {Number}   camLeft               Left Coordinate.
 param  {Number}   camTop                Top Coordinate.
-param  {Object}   [pg]                  off-screen graphics buffer.
+param  {Object}   [pg]                  Off-screen graphics buffer.
 ```
 
 ## Information
@@ -36,7 +36,7 @@ method drawLayer
 param  {Number}   layer                 Layer Index.
 param  {Number}   camLeft               Left Coordinate.
 param  {Number}   camTop                Top Coordinate.
-param  {Object}   [pg]                  off-screen graphics buffer.
+param  {Object}   [pg]                  Off-screen graphics buffer.
 ```
 
 ## Information
