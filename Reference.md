@@ -2,6 +2,8 @@
 
 ### TileMaps
 
+All Maps properties are accessible (and editable) through the TileMaps object.
+
 ```js
 console.log(TileMaps)
 ```
