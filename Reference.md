@@ -47,7 +47,7 @@ function preload() {
 
 ## Draw Methods
 
-## draw
+### draw
 
 draw() draws a TiledMap.
 
