@@ -386,7 +386,7 @@ param  {p5.Vector}   v                  Cam Coordinates.
 return {p5.Vector}                      Canvas Coordinates
 ```
 
-canvasToCam
+### canvasToCam
 
 ```
 param  {Number}   x                     Canvas Horizontal Coordinate.
