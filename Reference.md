@@ -170,7 +170,7 @@ return {p5.Vector}                     Camera (last used Canvas) Width and Heigh
 
 ### setCamSize
 
-Only useful for some pre-draw calculations, since Cam size is always the last Canvas used to draw.
+Only useful for some pre-draw calculations using Conversion Methods, since Cam size is always the last Canvas used to draw.
 
 ```
 param  {P5.Vector}   (width, height)
@@ -341,4 +341,86 @@ return {Number}                         Tile Index.
 param  {Number}   layer                 Layer Index.
 param  {p5.Vector}   v                  Coordinates.
 return {Number}                         Tile Index.
+```
+
+## Conversion Methods
+
+Conversion Methods between the 3 coordinate systems in use: MAP (Tile coordinates), CANVAS (Pixel coordinates) and CAM (relative coordinates of the draw).
+
+### canvasToMap
+
+```
+param  {Number}   x                     Canvas Horizontal Coordinate.
+param  {Number}   y                     Canvas Vertical Coordinate.
+return {p5.Vector}                      Map Coordinates
+```
+
+```
+param  {p5.Vector}   v                  Canvas Coordinates.
+return {p5.Vector}                      Map Coordinates
+```
+
+### mapToCanvas
+
+```
+param  {Number}   x                     Map Horizontal Coordinate.
+param  {Number}   y                     Map Vertical Coordinate.
+return {p5.Vector}                      Canvas Coordinates
+```
+
+```
+param  {p5.Vector}   v                  Map Coordinates.
+return {p5.Vector}                      Canvas Coordinates
+```
+
+### camToCanvas
+
+```
+param  {Number}   x                     Cam Horizontal Coordinate.
+param  {Number}   y                     Cam Vertical Coordinate.
+return {p5.Vector}                      Canvas Coordinates
+```
+
+```
+param  {p5.Vector}   v                  Cam Coordinates.
+return {p5.Vector}                      Canvas Coordinates
+```
+
+canvasToCam
+
+```
+param  {Number}   x                     Canvas Horizontal Coordinate.
+param  {Number}   y                     Canvas Vertical Coordinate.
+return {p5.Vector}                      Cam Coordinates
+```
+
+```
+param  {p5.Vector}   v                  Canvas Coordinates.
+return {p5.Vector}                      Cam Coordinates
+```
+
+### camToMap
+
+```
+param  {Number}   x                     Cam Horizontal Coordinate.
+param  {Number}   y                     Cam Vertical Coordinate.
+return {p5.Vector}                      Map Coordinates
+```
+
+```
+param  {p5.Vector}   v                  Cam Coordinates.
+return {p5.Vector}                      Map Coordinates
+```
+
+### mapToCam
+
+```
+param  {Number}   x                     Map Horizontal Coordinate.
+param  {Number}   y                     Map Vertical Coordinate.
+return {p5.Vector}                      Cam Coordinates
+```
+
+```
+param  {p5.Vector}   v                  Map Coordinates.
+return {p5.Vector}                      Cam Coordinates
 ```
