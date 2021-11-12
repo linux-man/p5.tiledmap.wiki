@@ -12,11 +12,9 @@ param  {Object}   [pg]                  Off-screen graphics buffer.
 
 draw() draws a TiledMap.
 
-Visible property is respected.
+Layer Visible property is respected.
 
-Opacity is ignored.
-
-The use of a off-screen graphics buffer is optional.
+Layer Opacity is ignored.
 
 Canvas (or the off-screen graphics buffer) IS NOT CLEARED BEFORE DRAWING.
 
@@ -25,6 +23,16 @@ Canvas (or the off-screen graphics buffer) IS NOT CLEARED BEFORE DRAWING.
 ```js
 function draw() {
   tmap.draw(x, y);
+}
+```
+
+An off-screen graphics buffer is optional but must be used if you need to control the Map position on Canvas.
+
+```js
+function draw() {
+  pg.clear();
+  tmap.draw(0, 0, 0, pg);
+  image(pg, 200, 200);
 }
 ```
 
@@ -43,9 +51,9 @@ param  {Object}   [pg]                  Off-screen graphics buffer.
 
 drawLayer() draws a TiledMap Layer.
 
-Visible property is ignored when drawing individual layers.
+Layer Visible property is ignored when drawing individual layers.
 
-The use of a off-screen graphics buffer is optional. Can be used for extra image editing or if you want to use the layer opacity property (which is ignored when drawing to canvas).
+The use of a off-screen graphics buffer is optional. Can be used for extra image editing or if you want to use the layer opacity property (which is ignored when drawing to canvas) or to control the Layer position on Canvas.
 
 Canvas (or the off-screen graphics buffer) IS NOT CLEARED BEFORE (that's up to you). That means you can draw several layers on a buffer, but the layer opacity will affect all layers drawn before.
 
