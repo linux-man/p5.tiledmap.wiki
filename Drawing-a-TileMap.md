@@ -26,7 +26,7 @@ function draw() {
 }
 ```
 
-An off-screen graphics buffer is optional but must be used if you need to control the Map position on Canvas.
+An off-screen graphics buffer is optional but must be used if you need to control the Map position (or size) on Canvas.
 
 ```js
 function draw() {
